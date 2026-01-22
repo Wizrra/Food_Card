@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: pink;
+}
+.header {
+  color: white;
+  font-weight: 900;
+  padding: 0 5rem;
+}
+
+.pizza p:nth-child(1) {
+  color: white;
+}
+
+.pizza p:nth-child(2) {
+  color: rgb(241, 241, 241);
+  width: 100%;
+  padding: 1rem 5rem;
+}
+.pizza h2:nth-child(3) {
+  color: rgb(255, 255, 255);
+  padding: 0 5rem;
+  font-size: 18px;
+  font-weight: 700;
+}
